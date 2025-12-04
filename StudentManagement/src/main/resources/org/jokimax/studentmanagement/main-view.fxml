@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.jokimax.studentmanagement.controller.MainController"
+            style="-fx-background-color: #f0f0f0;">
+
+    <top>
+        <HBox spacing="10" style="-fx-background-color: #2E86C1;" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Button fx:id="studentsButton" text="Students" onAction="#showStudents" style="-fx-text-fill: black;"/>
+            <Button fx:id="groupsButton" text="Groups" onAction="#showGroups" style="-fx-text-fill: black;"/>
+            <Button fx:id="eventsButton" text="Events" onAction="#showEvents" style="-fx-text-fill: black;"/>
+        </HBox>
+    </top>
+    <left>
+        <ScrollPane fitToWidth="true" style="-fx-background-color: transparent;">
+            <content>
+                <VBox fx:id="filterVBox" spacing="10" style="-fx-background-color: #e8f4fa; -fx-padding: 15;">
+                    <Label text="Filters" style="-fx-font-weight: bold; -fx-font-size: 14;"/>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </left>
+
+
+    <center>
+        <ScrollPane fitToWidth="true" fx:id="scrollPane">
+            <content>
+                <VBox fx:id="centerVBox" spacing="10">
+                    <padding>
+                        <Insets top="20" right="20" bottom="20" left="20"/>
+                    </padding>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+    <bottom>
+        <HBox spacing="10" style="-fx-background-color: #2E86C1;" alignment="CENTER_LEFT">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <Button fx:id="excelSaveButton" text="Save to Excel" onAction="#saveToExcel" style="-fx-text-fill: black;"/>
+            <Button fx:id="excelLoadButton" text="Load from Excel" onAction="#loadFromExcel" style="-fx-text-fill: black;"/>
+            <Button fx:id="csvSaveButton" text="Save to CSV" onAction="#saveToCSV" style="-fx-text-fill: black;"/>
+            <Button fx:id="csvLoadButton" text="Load from CSV" onAction="#loadFromCSV" style="-fx-text-fill: black;"/>
+            <Button fx:id="exportAttendanceButton"  text="Export attendance to PDF" onAction="#exportAttendancePDF" style="-fx-text-fill: black;"/>
+        </HBox>
+    </bottom>
+</BorderPane>

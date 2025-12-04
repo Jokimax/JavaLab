@@ -1,0 +1,151 @@
+{
+    "rooms": [
+        {
+            "name": "room1",
+            "messages": [
+                {
+                    "time": "2025-11-23T11:53:01.574543200",
+                    "type": "user",
+                    "message": "hey",
+                    "username": "Benas"
+                },
+                {
+                    "time": "2025-11-23T11:53:21.902215300",
+                    "type": "user",
+                    "message": "hi",
+                    "username": "Tomas"
+                },
+                {
+                    "time": "2025-11-23T11:53:34.846782800",
+                    "type": "user",
+                    "message": "hello",
+                    "username": "Jonas"
+                },
+                {
+                    "time": "2025-11-23T11:55:40.999756800",
+                    "type": "user",
+                    "message": "",
+                    "username": "Jonas"
+                }
+            ],
+            "id": 2,
+            "key": "r-room1"
+        },
+        {
+            "name": "Tomas Jonas",
+            "messages": [
+                {
+                    "time": "2025-11-23T11:50:26.440790400",
+                    "type": "user",
+                    "message": "sveikas",
+                    "username": "Tomas"
+                },
+                {
+                    "time": "2025-11-23T11:50:36.901300",
+                    "type": "user",
+                    "message": "labas",
+                    "username": "Jonas"
+                },
+                {
+                    "time": "2025-11-23T11:53:04.653755400",
+                    "type": "user",
+                    "message": "",
+                    "username": "Tomas"
+                }
+            ],
+            "id": 1,
+            "key": "p-Tomas Jonas"
+        },
+        {
+            "name": "Jonas Arturas",
+            "messages": [
+                {
+                    "time": "2025-12-04T09:14:58.689921900",
+                    "type": "user",
+                    "message": "labas",
+                    "username": "Arturas"
+                },
+                {
+                    "time": "2025-12-04T09:15:08.467375100",
+                    "type": "user",
+                    "message": "sveikas",
+                    "username": "Jonas"
+                },
+                {
+                    "time": "2025-12-04T09:15:37.103017",
+                    "type": "user",
+                    "message": "alio4",
+                    "username": "Arturas"
+                }
+            ],
+            "id": 3,
+            "key": "p-Jonas Arturas"
+        },
+        {
+            "name": "test",
+            "messages": [
+                {
+                    "time": "2025-12-04T09:15:25.909211400",
+                    "type": "user",
+                    "message": "alio",
+                    "username": "Jonas"
+                },
+                {
+                    "time": "2025-12-04T09:16:02.202283500",
+                    "type": "user",
+                    "message": "alio",
+                    "username": "Arturas"
+                },
+                {
+                    "time": "2025-12-04T09:16:17.252178200",
+                    "type": "user",
+                    "message": "sveiki",
+                    "username": "Benas"
+                },
+                {
+                    "time": "2025-12-04T09:16:26.775105700",
+                    "type": "user",
+                    "message": "as",
+                    "username": "Arturas"
+                }
+            ],
+            "id": 4,
+            "key": "r-test"
+        },
+        {
+            "name": "Jonas Benas",
+            "messages": [{
+                "time": "2025-12-04T09:17:00.549417600",
+                "type": "user",
+                "message": "assad",
+                "username": "Jonas"
+            }],
+            "id": 5,
+            "key": "p-Jonas Benas"
+        }
+    ],
+    "nextRoomId": 6,
+    "nextUserId": 5,
+    "users": [
+        {
+            "password": "$2a$10$jlY2IQrFL9vgMYss4VxbseckMBbBHSyGlcXmRf/ljMYh5hIyHFIJu",
+            "id": 4,
+            "username": "Arturas"
+        },
+        {
+            "password": "$2a$10$zr1zxMFuNZpe8QUpjuMkc.2sxw4KoLz611CBq4PZ.OFke6Y1UV8oi",
+            "id": 2,
+            "username": "Tomas"
+        },
+        {
+            "password": "$2a$10$yR6DBMewSRahN94QZ/9Uxe.QajZ/woFj0VYo4YbpCQ9DYvbRYltYW",
+            "id": 3,
+            "username": "Benas"
+        },
+        {
+            "password": "$2a$10$cXhPoV5Bhz2frZb6aYwryOwDpP660xrtdY966splPQ/CY.rtb.qWm",
+            "id": 1,
+            "username": "Jonas"
+        }
+    ]
+}

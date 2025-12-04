@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.TableView?>
+
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.TextArea?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.jokimax.multithreadeddata.MainController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <TableView fx:id="table1" VBox.vgrow="NEVER"/>
+    <HBox spacing="10">
+        <Label>Start Date</Label>
+        <DatePicker fx:id="startDate1"/>
+        <Label>End Date</Label>
+        <DatePicker fx:id="endDate1"/>
+        <Label>Name</Label>
+        <TextArea fx:id="name1"/>
+    </HBox>
+    <ProgressBar fx:id="progress1" progress="0.5" maxWidth="Infinity" minHeight="20"/>
+    <Text fx:id="loadingMessage1"/>
+
+    <TableView fx:id="table2" VBox.vgrow="NEVER"/>
+    <HBox spacing="10">
+        <Label>Start Date</Label>
+        <DatePicker fx:id="startDate2"/>
+        <Label>End Date</Label>
+        <DatePicker fx:id="endDate2"/>
+        <Label>Name</Label>
+        <TextArea fx:id="name2"/>
+    </HBox>
+    <ProgressBar fx:id="progress2" progress="1" maxWidth="Infinity" minHeight="20"/>
+    <Text fx:id="loadingMessage2"/>
+
+    <TableView fx:id="table3" VBox.vgrow="NEVER"/>
+    <HBox spacing="10">
+        <Label>Start Date</Label>
+        <DatePicker fx:id="startDate3"/>
+        <Label>End Date</Label>
+        <DatePicker fx:id="endDate3"/>
+        <Label>Name</Label>
+        <TextArea fx:id="name3"/>
+    </HBox>
+    <ProgressBar fx:id="progress3" progress="0.25" maxWidth="Infinity" minHeight="20"/>
+    <Text fx:id="loadingMessage3"/>
+
+</VBox>

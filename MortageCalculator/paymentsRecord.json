@@ -1,0 +1,197 @@
+{
+    "Payments sum": 11159.34,
+    "Payments": [
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 19043.2,
+            "Type": "Payment",
+            "Principal payment": 384.02,
+            "Interest payment": 80.95,
+            "Date": "2027-01-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 18657.58,
+            "Type": "Payment",
+            "Principal payment": 385.62,
+            "Interest payment": 79.35,
+            "Date": "2027-02-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 18270.35,
+            "Type": "Payment",
+            "Principal payment": 387.23,
+            "Interest payment": 77.74,
+            "Date": "2027-03-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 17881.51,
+            "Type": "Payment",
+            "Principal payment": 388.84,
+            "Interest payment": 76.13,
+            "Date": "2027-04-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 17491.05,
+            "Type": "Payment",
+            "Principal payment": 390.46,
+            "Interest payment": 74.51,
+            "Date": "2027-05-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 17098.96,
+            "Type": "Payment",
+            "Principal payment": 392.09,
+            "Interest payment": 72.88,
+            "Date": "2027-06-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 16705.24,
+            "Type": "Payment",
+            "Principal payment": 393.72,
+            "Interest payment": 71.25,
+            "Date": "2027-07-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 16309.88,
+            "Type": "Payment",
+            "Principal payment": 395.36,
+            "Interest payment": 69.61,
+            "Date": "2027-08-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 15912.87,
+            "Type": "Payment",
+            "Principal payment": 397.01,
+            "Interest payment": 67.96,
+            "Date": "2027-09-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 15514.2,
+            "Type": "Payment",
+            "Principal payment": 398.67,
+            "Interest payment": 66.3,
+            "Date": "2027-10-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 15113.87,
+            "Type": "Payment",
+            "Principal payment": 400.33,
+            "Interest payment": 64.64,
+            "Date": "2027-11-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 14711.87,
+            "Type": "Payment",
+            "Principal payment": 402,
+            "Interest payment": 62.97,
+            "Date": "2027-12-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 14308.2,
+            "Type": "Payment",
+            "Principal payment": 403.67,
+            "Interest payment": 61.3,
+            "Date": "2028-01-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 13902.85,
+            "Type": "Payment",
+            "Principal payment": 405.35,
+            "Interest payment": 59.62,
+            "Date": "2028-02-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 13495.81,
+            "Type": "Payment",
+            "Principal payment": 407.04,
+            "Interest payment": 57.93,
+            "Date": "2028-03-01"
+        },
+        {
+            "Total payment": 464.98,
+            "Unpaid amount left": 13087.06,
+            "Type": "Payment",
+            "Principal payment": 408.75,
+            "Interest payment": 56.23,
+            "Date": "2028-04-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 12676.62,
+            "Type": "Payment",
+            "Principal payment": 410.44,
+            "Interest payment": 54.53,
+            "Date": "2028-05-01"
+        },
+        {
+            "Total payment": 464.98,
+            "Unpaid amount left": 12264.46,
+            "Type": "Payment",
+            "Principal payment": 412.16,
+            "Interest payment": 52.82,
+            "Date": "2028-06-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 11850.59,
+            "Type": "Payment",
+            "Principal payment": 413.87,
+            "Interest payment": 51.1,
+            "Date": "2028-07-01"
+        },
+        {
+            "Total payment": 464.98,
+            "Unpaid amount left": 11434.99,
+            "Type": "Payment",
+            "Principal payment": 415.6,
+            "Interest payment": 49.38,
+            "Date": "2028-08-01"
+        },
+        {
+            "Total payment": 464.97,
+            "Unpaid amount left": 11017.67,
+            "Type": "Payment",
+            "Principal payment": 417.32,
+            "Interest payment": 47.65,
+            "Date": "2028-09-01"
+        },
+        {
+            "Total payment": 464.98,
+            "Unpaid amount left": 10598.6,
+            "Type": "Payment",
+            "Principal payment": 419.07,
+            "Interest payment": 45.91,
+            "Date": "2028-10-01"
+        },
+        {
+            "Total payment": 464.98,
+            "Unpaid amount left": 10177.78,
+            "Type": "Payment",
+            "Principal payment": 420.82,
+            "Interest payment": 44.16,
+            "Date": "2028-11-01"
+        },
+        {
+            "Total payment": 464.98,
+            "Unpaid amount left": 9755.21,
+            "Type": "Payment",
+            "Principal payment": 422.57,
+            "Interest payment": 42.41,
+            "Date": "2028-12-01"
+        }
+    ]
+}

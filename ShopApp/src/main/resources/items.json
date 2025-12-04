@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Kompiuteris",
+    "type": "electronics",
+    "price": 999.99,
+    "description": "16gb ram 8gb vram 256gb storage 8core/16thread"
+  },
+  {
+    "name": "Ausines",
+    "type": "electronics",
+    "price": 149.99,
+    "description": "Aukstos kokybes ausines"
+  },
+  {
+    "name": "Duona",
+    "type": "food",
+    "price": 1.99,
+    "description": "Juoda ruginiu miltu duona 500g"
+  },
+  {
+    "name": "Gira",
+    "type": "drink",
+    "price": 2.99,
+    "description": "1l"
+  },
+  {
+    "name": "Coca-cola",
+    "type": "drink",
+    "price": 0.99,
+    "description": "0.25l"
+  }
+]

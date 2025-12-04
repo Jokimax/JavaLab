@@ -1,0 +1,7 @@
+"ID","Name","Description","GroupID","Date","Happened"
+"1","Exam","","1","2025-11-23","false"
+"2","Project","","1","2025-11-30","false"
+"4","Project due date","","1","2025-12-07","false"
+"5","Lecture","","1","2025-12-04","false"
+"6","Practice","","1","2025-12-05","false"
+"3","Practice","","2","2025-11-22","false"
